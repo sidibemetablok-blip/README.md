@@ -1,0 +1,35 @@
+# PROJET AXIOME — Sovereign Post-Carceral Security Architecture
+
+**Author:** Moussa Sidibé (NuaRts / Fu-Hum Conceptual Architecture)  
+**Date:** December 2026  
+**Contact:** sidibemetablok@gmail.com  
+**License:** All Rights Reserved — Conceptual & Architectural Disclosure for Institutional Research Evaluation  
+
+---
+
+## Overview
+**Projet Axiome** is a sovereign, privacy-preserving security architecture designed to prevent high-risk post-carceral recidivism without resorting to mass surveillance, predictive behavioral profiling, or indiscriminate biometric tracking.
+
+The framework operates on strict judicial indexing, edge-computing isolation, and automated cryptographic expiration.
+
+---
+
+## Core Modules
+
+### 1. Axiome 1: Judicial Perimeter & Release-Number Indexing
+* **Release Number (`ID_Sortie`):** Biometric indexing is strictly limited to individuals subject to an active judicial order upon physical release from custody.
+* **Zero Mass Surveillance:** Unindexed citizens are ignored in real time; no continuous video streams are recorded or centralized.
+* **Automated Purge (TTL):** Biometric vectors are irreversibly erased upon legal expiration of the judicial measure.
+* **State Sovereignty & Counter-Power:** Civil identity tables remain isolated on sovereign judicial servers, requiring dual cryptographic authorization (penitentiary + judicial authority).
+
+### 2. Axiome 2: Triple-Lock Weapon Detection & Directional Optical Neutralization
+Axiome 2 prevents armed recidivism in critical public hubs using a simultaneous **Triple-Lock Validation ($V_1 \land V_{2a} \land V_{2b}$)**:
+
+1. **Lock $V_1$ (Biometric Release-Number Match):** High-confidence facial match against an active `ID_Sortie` carrying a judicial weapons ban.
+2. **Lock $V_{2a}$ (Magnetometric Signature):** Detection of an anomalous metallic mass carried on the person or in hand luggage.
+3. **Lock $V_{2b}$ (Laser / LiDAR Geometric Profiling):** High-precision laser relief scan identifying firearm or prohibited blade geometry beneath clothing—eliminating false positives (keys, phones) without anatomical body imaging.
+
+#### Tactical Sequence (< 100 ms)
+* **$t = 0\text{ ms}$:** Edge AI validates $V_1 \land V_{2a} \land V_{2b}$.
+* **$t + 50\text{ ms}$:** **Directional Optical Flash**—a focused high-intensity light pulse aimed along the subject's optical axis provides non-lethal temporary dazzle (3–5 seconds), captures high-resolution evidentiary proof, and silently marks the target for nearby response units without triggering crowd panic or blocking exits.
+* **$t + 100\text{ ms}$:** Encrypted alert (`ID_Sortie`, timestamped image, laser-metal signature, sensor ID) transmitted exclusively to authorized judicial and law enforcement command.
