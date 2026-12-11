@@ -1,0 +1,30 @@
+PROJET AXIOME — Sovereign Post-Carceral Security Architecture
+Author: Moussa Sidibé (NuaRts / Fu-Hum Conceptual Architecture)
+Date: December 2026
+Contact: sidibemetablok@gmail.com
+Repository: https://github.com/sidibemetablok-blip/Projet-Axiome
+License: All Rights Reserved — Conceptual & Architectural Disclosure for Institutional Research Evaluation
+Overview
+Projet Axiome is a sovereign, privacy-preserving security architecture designed to prevent high-risk post-carceral recidivism without resorting to mass surveillance, predictive behavioral profiling, or indiscriminate biometric tracking.
+The framework operates on strict judicial indexing, edge-computing isolation (Edge AI / Zero-Streaming), multi-layer physical verification, and automated cryptographic expiration.
+Core Modules
+1. Axiome 1: Judicial Perimeter & Release-Number Indexing
+Release Number (ID_Sortie): Biometric indexing is strictly restricted to individuals subject to an active judicial order upon physical release from custody.
+Zero Mass Surveillance: Unindexed citizens are ignored in real time; no continuous video streams are recorded or centralized.
+Automated Purge (TTL — Time-To-Live): Biometric and biomechanical vectors are irreversibly erased upon legal expiration of the judicial measure.
+State Sovereignty & Counter-Power: Civil identity tables remain isolated on sovereign judicial servers, requiring dual cryptographic authorization (penitentiary administration + judicial authority).
+2. Axiome 2: Triple-Lock Weapon Detection, Gravimetric Anti-Mask Relay & Directional Optical Neutralization
+Axiome 2 prevents armed recidivism in critical public hubs (transit stations, courts, sensitive infrastructure) using a simultaneous Triple-Lock Validation combined with an anti-mask fallback:A. Identification & Anti-Mask Relay (V_1 / V_{1\text{-grav}})
+1. Standard Mode (V_1 — Biometric Release-Number Match): High-confidence facial match against an active ID_Sortie carrying a judicial weapons prohibition.
+2. Masked Target Relay (V_{1\text{-grav}} — Gravimetric & Gait Biomechanics): If a subject's face is occluded (mask, hood, scarf) and a weapon signature (V_{2a} \land V_{2b}) is detected, the system automatically switches to floor-based gravimetric sensors (dynamic weight, plantar pressure, center of gravity, stride asymmetry) paired with periocular matching (eye-region geometry) registered upon custody release. Unarmed masked citizens are never analyzed or flagged.
+B. Concealed Weapon Verification (V_{2a} \land V_{2b})
+1. Lock V_{2a} (Magnetometric Signature): Detection of an anomalous metallic mass carried on the person or in hand luggage.
+2. Lock V_{2b} (Laser / LiDAR Geometric Profiling): High-precision laser relief scan identifying firearm or prohibited blade geometry beneath clothing—eliminating false positives (keys, phones, belt buckles) without generating anatomical body imagery or slowing pedestrian flow.
+3. Sub-100ms Tactical Sequence
+Upon validation of the logical condition, the sensor executes a non-lethal, localized response without locking exits or triggering crowd panic:Timing Tactical Phase Operational & Evidentiary Function
+t = 0\text{ ms} Multi-Sensor Validation Local Edge AI confirms ID_Sortie (facial or floor gravimetric/gait relay), metallic density, and laser weapon geometry.
+t + 50\text{ ms} Directional Optical Flash Focused high-intensity light pulse aimed strictly along the subject's ocular axis: induces temporary non-lethal visual dazzle (3–5 seconds) to break motor momentum without crowd panic, captures high-resolution evidentiary proof, and silently marks the target for nearby response units.
+t + 100\text{ ms} Sovereign Alert Encrypted transmission (ID_Sortie, timestamped image, gravimetric/laser-metal signature, sensor ID) exclusively to authorized judicial and law enforcement command.Regulatory & Ethical Alignment (EU AI Act & GDPR)
+Privacy-by-Design: Zero data retention for unindexed citizens; zero behavioral or emotional inference.
+Proportionality & Judicial Control: Every active token requires a court mandate and expires automatically via cryptographic TTL.
+Full State Sovereignty: Hardware, algorithmic weights, and cryptographic keys remain under the exclusive control of the deploying sovereign state.
