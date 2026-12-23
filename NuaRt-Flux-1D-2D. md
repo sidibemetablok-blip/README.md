@@ -1,0 +1,58 @@
+# NuaRt — Dalle Piétonne Active (Flux 1D → 2D)
+
+**Auteur :** Prophète Digital (`@LeVetoDuReel` / `sidibemetablok-blip`)  
+**Catégorie :** Architecture conceptuelle / Matériaux actifs / Dynamique piétonne
+
+---
+
+## 1. Principe fondamental : Passer du 1D au 2D sans freiner le mouvement
+
+Ce concept propose une matière urbaine pour route piétonne capable de **pomper et redistribuer un flux du niveau 1D vers le niveau 2D** sans jamais interrompre l'élan du marcheur :
+
+* **Niveau 1D (La ligne) :** Le piéton avance selon un axe unique ($X$). Chaque pas est une impulsion verticale et ponctuelle sur cette ligne.
+* **Niveau 2D (La surface) :** La dalle agit comme une membrane active. L'énergie ou la pression de l'impact est immédiatement captée puis **étalée latéralement** sur l'ensemble du plan horizontal ($X, Y$).
+
+Le système repose sur une double exigence mécanique : rester **parfaitement rigide en surface** (aucun effet de sol mou qui fatigue la marche) tout en étant **actif et directionnel en dessous**.
+
+---
+
+## 2. Architecture technique en 5 couches
+
+| Couche | Fonction | Matériau / Mécanisme |
+| :--- | :--- | :--- |
+| **1. Contact (Surface)** | Recevoir l'axe du pas (1D) avec un appui franc (débattement ≤ 1–2 mm). | Plaque mince rigide (composite minéral ou polymère haute densité) à micro-joints périphériques. |
+| **2. Activation (Transition 1D)** | Convertir la pression verticale en flux unidirectionnel. | Micro-actionneurs (pastilles piézoélectriques ou micro-membranes élastomères) avec clapets anti-retour. |
+| **3. Pompage (Matrice 1D → 2D)** | Diffuser l'impulsion latéralement sur tout le plan horizontal ($X, Y$). | Structure alvéolaire ou réseau de micro-canaux orientés en étoile / grille croisée. |
+| **4. Régulation (Tampon 2D)** | Transformer les pas saccadés en un flux continu et exploitable. | Supercondensateurs plats flexibles (version électrique) ou chambre d'équilibre souple (version fluide). |
+| **5. Fondation (Socle)** | Encaisser la réaction et renvoyer 100 % de l'effort vers le haut. | Base rigide et inerte (béton compressé / dalle modulaire verrouillée). |
+
+---
+
+## 3. Comportement visuel et lumineux
+
+Au repos, la dalle présente un aspect minéral sobre, traversé de fines rainures géométriques.
+1. **Impact (1D) :** Allumage d'un noyau lumineux net et dense (blanc chaud / ambre) sous la semelle.
+2. **Étalement (2D) :** Propagation instantanée de filaments lumineux le long des micro-rainures latérales.
+3. **Sillage continu :** Les ondes successives fusionnent en un ruban fluide qui accompagne le tempo de la marche.
+4. **Croisements :** Lorsque deux piétons se croisent, leurs ondes se superposent et intensifient la trame aux points d'intersection.
+5. **Extinction lente :** Retour progressif au calme minéral en 2 à 3 secondes.
+
+---
+
+## 4. Comparaison des technologies de pompage
+
+| Critère | Version Électrique (Piézoélectrique) | Version Pneumatique / Hydraulique (Air ou Eau) |
+| :--- | :--- | :--- |
+| **Principe** | Compression de cristaux libérant une charge électrique dans un réseau plat. | Compression de micro-membranes chassant de l'air ou un liquide dans des canaux capillaires. |
+| **Sensation sous le pied** | Quasi nulle (déformation infime). | Légèrement perceptible si mal calibrée (exige des valves fermes). |
+| **Atouts** | Réponse instantanée, dalle très mince, aucune fuite. | Robuste, réparable avec des matériaux locaux, déplace directement la matière/chaleur. |
+| **Limites** | Faible puissance par pas, coût électronique élevé. | Frottements internes, usure des joints, risque d'encrassement. |
+| **Usages idéaux** | Éclairage dynamique, signalisation, capteurs de flux piéton. | Refroidissement passif des allées (climat chaud), drainage actif, aération souterraine. |
+
+### Option Hybride
+Une dalle dont la structure interne pompe de l'air ou de l'eau pour la régulation thermique/drainage, couplée à de fines pastilles piézoélectriques en surface pour déclencher l'onde lumineuse.
+
+---
+
+## 5. Licence et Collaboration
+Concept publié en documentation ouverte pour recherche et développement. Les modalités de partenariat ou d'exploitation technique sont définies au cas par cas avec les partenaires intéressés.
