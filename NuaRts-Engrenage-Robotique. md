@@ -1,0 +1,31 @@
+# Engrenage à Axe Laser & Matière Robotique
+
+> **Principe fondamental :** *Transformer la rupture (la coupe en deux) en mécanisme structurel, grâce à une matière active qui répartit sa masse comme un organisme vivant.*
+
+---
+
+## 1. Architecture du système
+Le système repose sur un **engrenage massif suspendu** au centre d'un puits circulaire :
+* **L'axe laser** traverse l'épaisseur de la roue jusqu'à la pleine profondeur pour la diviser en **deux demi-cercles**.
+* **Le retour en demi-cercle** opère la transition mécanique entre la roche (l'enclume passive) et l'action active.
+* **Le soutien du décor** : face à la violence du *retour barbare*, les parois du puits ne sont plus un simple cadre. Elles agissent comme une **force extérieure à l'échelle du décor** qui absorbe l'onde de choc et reprend les efforts en charge.
+
+## 2. Matière robotique & Auto-adaptation
+Contrairement à un métal rigide qui cède sous le cisaillement et le choc thermique, l'engrenage est composé d'une **matière robotique programmable** :
+* **Redistribution dynamique** : dès que la coupe laser approche de la pleine profondeur, les modules adjacents se verrouillent pour rigidifier les nouvelles lèvres de séparation.
+* **Division fonctionnelle et réversible** : la coupe ne détruit pas la pièce ; elle scinde un système unique en deux demi-engrenages autonomes capables de se stabiliser et de se reconnecter.
+* **Gestion thermique** : la ligne de coupe suit un tracé sacrificiel ou écarte les circuits actifs avant le passage du faisceau.
+
+## 3. Lois d'équilibre conceptuelles
+* **Épaisseur + Travail $\longrightarrow$ Charge limite (« se botaniser »)**  
+  À l'image d'un végétal qui épaissit ses fibres là où le vent tire, la structure mobilise à la fois sa réserve de matière (*épaisseur*) et sa réaction active (*travail*) pour repousser la limite de rupture.
+* **Conservation de la masse utile**  
+  $$1\text{ kg de matière (caou)} = 1\text{ kg d'épaisseur utilisée}$$  
+  Zéro matière morte : chaque gramme est activement mobilisé là où s'applique la contrainte.
+
+---
+
+## 4. Axes de développement à venir
+- [ ] Modélisation géométrique exacte du **retour en demi-cercle**.
+- [ ] Définition de l'**alimentation énergétique** des deux demi-engrenages après coupure de l'axe central.
+- [ ] Schéma d'ancrage entre la matière robotique et le **soutien du décor**.
